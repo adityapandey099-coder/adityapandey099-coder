@@ -1,16 +1,20 @@
-## Hi there 👋
+Hi there, I'm Aditya Pandey 👋
 
-<!--
-**adityapandey099-coder/adityapandey099-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA (Data Science & AI) Student at Shri Ramswaroop Memorial University (SRMU)
+🚀 Mission: Mastering C, Python, and AI Engineering to build scalable tech products for global markets.
 
-Here are some ideas to get you started:
+🛠️ Tech Stack & Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• Programming Languages: C, Python, Shell Scripting (Bash), HTML/CSS
+• Data Science & Visualization: NumPy, Pandas, Matplotlib, Seaborn
+• OS & Developer Tools: Linux (Ubuntu), Git, GitHub, VS Code, Google Colab
+
+📌 Current Roadmap (2026–2027)
+
+• Strengthening core logic with C (Pointers, Memory, File Handling) and Python.
+• Practicing Linux administration & Shell Scripting.
+• Building end-to-end Data Analysis & AI mini-projects in public.
+
+📫 Connect With Me
+
+• GitHub: adityapandey099-coder
